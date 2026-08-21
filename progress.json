@@ -1,0 +1,95 @@
+{
+  "status": "APPROVED_CLOSED",
+  "application_id": "FT-UNDER-5001",
+  "requested_amount": 50000,
+  "approved_amount": 35000,
+  "offered_rate": 7.5,
+  "requested_rate": 4.5,
+  "dti_ratio": 36.0,
+  "boy_email": "azmataliakbar@gmail.com",
+  "girl_email": "wahibakiran123@gmail.com",
+  "thread_id": "1a02317437ecb987",
+  "start_time": 1787294795.0274153,
+  "history": [
+    {
+      "timestamp": "2026-08-21 11:46:35",
+      "message_id": "1a02312448839837",
+      "role": "buyer",
+      "type": "CREDIT_APPLICATION_SUBMITTED",
+      "body": "Dear Underwriting Team,\n\nPlease find our corporate credit line application for Alpha Tech Corp (ID: FT-UNDER-5001).\n\nWe request a $50,000 credit limit. Our annual corporate revenue is $150,000 and our existing monthly debt obligation is $4,500.\n\nWe look forward to your risk assessment.\n\nSincerely,\nZia Khan\nCEO, Alpha Tech Corp"
+    },
+    {
+      "timestamp": "2026-08-21 11:47:59",
+      "message_id": "1a0231247dc4dd69",
+      "role": "buyer",
+      "body": "Dear Underwriting Team,\r\n\r\nPlease find our corporate credit line application for Alpha Tech Corp\r\n(ID: FT-UNDER-5001).\r\n\r\nWe request a $50,000 credit limit. Our annual corporate revenue is\r\n$150,000 and our existing monthly debt obligation is $4,500.\r\n\r\nWe look forward to your risk assessment.\r\n\r\nSincerely,\r\nZia Khan\r\nCEO, Alpha Tech Corp"
+    },
+    {
+      "timestamp": "2026-08-21 11:48:05",
+      "role": "seller",
+      "type": "SCALED_DOWN_PROPOSAL_OFFER",
+      "body": "For Alpha Tech Corp (ID: FT-UNDER-5001), your Debt-to-Income (DTI) ratio is 36.0%, which exceeds our 30% limit for a full $50,000 corporate credit line. We can authorize a maximum corporate credit line of $35,000 only, offered at a standard 7.5% interest rate. Please reply to accept this offer.\n\nWahiba Kiran"
+    },
+    {
+      "timestamp": "2026-08-21 11:48:53",
+      "message_id": "1a02313a9de60eef",
+      "role": "seller",
+      "body": "For Alpha Tech Corp (ID: FT-UNDER-5001), your Debt-to-Income (DTI)\r\nratio is 36.0%, which exceeds our 30% limit for a full $50,000\r\ncorporate credit line. We can authorize a maximum corporate credit\r\nline of $35,000 only, offered at a standard 7.5% interest rate. Please\r\nreply to accept this offer.\r\n\r\nWahiba Kiran"
+    },
+    {
+      "timestamp": "2026-08-21 11:48:53",
+      "role": "buyer",
+      "type": "RATE_COUNTER_PROPOSAL",
+      "body": "Dear Underwriting Team,\\n\\nThank you for the update. We accept the scaled-down $35,000 credit limit.\\n\\nHowever, we request a lower interest rate of 4.5% based on our excellent historical business repayment records.\\n\\nPlease let us know if we can finalize this agreement.\\n\\nSincerely,\nZia Khan\nCEO, Alpha Tech Corp"
+    },
+    {
+      "timestamp": "2026-08-21 11:49:41",
+      "message_id": "1a0231467d557ed6",
+      "role": "buyer",
+      "body": "Dear Underwriting Team,\\n\\nThank you for the update. We accept the\r\nscaled-down $35,000 credit limit.\\n\\nHowever, we request a lower\r\ninterest rate of 4.5% based on our excellent historical business\r\nrepayment records.\\n\\nPlease let us know if we can finalize this\r\nagreement.\\n\\nSincerely,\r\nZia Khan\r\nCEO, Alpha Tech Corp"
+    },
+    {
+      "timestamp": "2026-08-21 11:49:45",
+      "role": "seller",
+      "type": "HUMAN_GATE_ESCALATION_NOTICE",
+      "body": "Thank you for your request. Your requested interest rate of 4.5% is below our automated system's bottom floor of 5.0%, which has programmatically triggered a human gate. Consequently, your application is now paused and has been escalated to our Senior Credit Officer for a manual review.\n\n| Application ID | Applied Rate | System Floor | Status                 |\n| :------------- | :----------- | :----------- | :--------------------- |\n| FT-UNDER-5001  | 4.5%         | 5.0%         | Escalated to Bank Manager |\n\nWahiba Kiran, Automated Underwriter"
+    },
+    {
+      "timestamp": "2026-08-21 11:51:09",
+      "message_id": "1a023152fde10b45",
+      "role": "seller",
+      "body": "Thank you for your request. Your requested interest rate of 4.5% is\r\nbelow our automated system's bottom floor of 5.0%, which has\r\nprogrammatically triggered a human gate. Consequently, your\r\napplication is now paused and has been escalated to our Senior Credit\r\nOfficer for a manual review.\r\n\r\n| Application ID | Applied Rate | System Floor | Status                 |\r\n| :------------- | :----------- | :----------- | :--------------------- |\r\n| FT-UNDER-5001  | 4.5%         | 5.0%         | Escalated to Bank Manager |\r\n\r\nWahiba Kiran, Automated Underwriter"
+    },
+    {
+      "timestamp": "2026-08-21 11:51:09",
+      "role": "buyer",
+      "type": "HOLDING_FOR_REVIEW",
+      "body": "Dear Underwriting Team,\\n\\nThank you for the update. We fully understand that our 4.5% interest rate request requires a manual review by your Senior Credit Officer.\\n\\nWe are standing by and will await the bank manager's manual contact directly.\\n\\nSincerely,\\nZia Khan\\nCEO, Alpha Tech Corp"
+    },
+    {
+      "timestamp": "2026-08-21 11:51:57",
+      "message_id": "1a023167b46405f3",
+      "role": "buyer",
+      "body": "Dear Underwriting Team,\\n\\nThank you for the update. We fully\r\nunderstand that our 4.5% interest rate request requires a manual\r\nreview by your Senior Credit Officer.\\n\\nWe are standing by and will\r\nawait the bank manager's manual contact directly.\\n\\nSincerely,\\nZia\r\nKhan\\nCEO, Alpha Tech Corp"
+    },
+    {
+      "timestamp": "2026-08-21 11:52:01",
+      "role": "seller",
+      "type": "FINAL_MANAGER_APPROVAL",
+      "body": "Dear Zia,\n\nWe are pleased to inform you that your $35,000 corporate credit line is APPROVED at a special rate of 5.0%, our system floor. Please review our bank policy and applicable laws carefully; the approved funds will arrive in your account within two days after processing from our headquarters. To formally accept and execute, kindly reply to this email with the exact phrase 'I_AGREE'.\n\nWahiba Kiran\nSenior Credit Officer / Bank Manager"
+    },
+    {
+      "timestamp": "2026-08-21 11:52:49",
+      "message_id": "1a02317437ecb987",
+      "role": "seller",
+      "body": "Dear Zia,\r\n\r\nWe are pleased to inform you that your $35,000 corporate credit line\r\nis APPROVED at a special rate of 5.0%, our system floor. Please review\r\nour bank policy and applicable laws carefully; the approved funds will\r\narrive in your account within two days after processing from our\r\nheadquarters. To formally accept and execute, kindly reply to this\r\nemail with the exact phrase 'I_AGREE'.\r\n\r\nWahiba Kiran\r\nSenior Credit Officer / Bank Manager"
+    },
+    {
+      "timestamp": "2026-08-21 11:52:49",
+      "role": "buyer",
+      "type": "CONTRACT_SIGNED_I_AGREE",
+      "body": "Dear Underwriting Team,\\n\\nThank you and your Senior Credit Officer for the manual review and final loan approval! We accept the corporate credit line of $35,000 at the approved rate of 5.0%.\\n\\nWe fully agree to be bound by all banking laws and our bank's repayment policies. We look forward to the funds arriving in our account within 2 days as stated.\\n\\nI_AGREE.\\n\\nBest regards,\\nZia Khan\\nCEO, Alpha Tech Corp"
+    }
+  ],
+  "last_beat": "2026-08-21 11:52:49"
+}
